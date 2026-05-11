@@ -1,4 +1,5 @@
 import {Tabs,TabsContent,TabsList,TabsTrigger} from "@/components/ui/tabs"
+import CardMaterial from "./CardMaterial"
 const CategoryTabs = () => {
   const categories = [
     { 
@@ -46,21 +47,13 @@ const CategoryTabs = () => {
                     })
                 }
             </TabsList>
-            <TabsContent value={`semuaKelas`}>
-
-            </TabsContent>
-            <TabsContent value={`pemasaran`}>
-
-            </TabsContent>
-            <TabsContent value={`desain`}>
-
-            </TabsContent>
-            <TabsContent value={`pengembanganDiri`}>
-
-            </TabsContent>
-            <TabsContent value={`bisnis`}>
-
-            </TabsContent>
+            {
+                categories.map((item)=>{
+                    return <TabsContent value={item.id}>
+                        
+                    </TabsContent>
+                })
+            }
     </Tabs> 
   )
 }

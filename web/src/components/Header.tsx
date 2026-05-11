@@ -11,7 +11,7 @@ type HeaderProps = {
 
 const Header = ({ imgUrl, title, profileUrl, isLoggedIn = false }: HeaderProps) => {
   return (
-    <header className="h-[80px] flex items-center w-full border-b border-[#0000002A] bg-white px-[120px] py-[14px]">
+    <header className="h-[80px] flex items-center border-b border-[#0000002A] bg-white py-[14px] px-[20px] lg:px-[120px]">
       {title ? (
         <Link
           to="/"
@@ -24,9 +24,10 @@ const Header = ({ imgUrl, title, profileUrl, isLoggedIn = false }: HeaderProps) 
         </Link>
       ) : (
         <div className="flex w-full items-center justify-between">
-          <img src={imgUrl} alt="logo" className="h-[30px] w-[193px]" />
+          <img src={imgUrl} alt="logo" className="w-32 lg:w-[193px]" />
+
           {isLoggedIn ? (
-            <div className="flex items-center">
+            <div className="flex items-center space-between">
               <Link
                 to="/category"
                 className={buttonVariants({
