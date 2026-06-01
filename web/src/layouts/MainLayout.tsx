@@ -1,4 +1,5 @@
 import Header from "@/components/Header"
+import Footer from "@/components/Footer"
 import avatarImage from "@/assets/avatar.png"
 import logoImage from "@/assets/logo.png"
 import { Outlet, useLocation } from "react-router-dom"
@@ -10,9 +11,10 @@ const MainLayout = () => {
   const isAuthPage = AUTH_ROUTES.has(location.pathname)
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen overflow-x-hidden bg-white">
       {!isAuthPage && <Header imgUrl={logoImage} profileUrl={avatarImage} isLoggedIn={false} />}
       <Outlet />
+      {!isAuthPage && <Footer />}
     </div>
   )
 }
