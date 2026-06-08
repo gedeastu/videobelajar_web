@@ -702,7 +702,7 @@ const CategoryTabs = () => {
                                     data-active:!text-[#FF3D1F]
                                     data-active:!font-semibold
                                     after:absolute after:left-0 after:bottom-0
-                                    after:h-[3px] after:w-0 after:rounded-full after:bg-[#FF3D1F]
+                                    after:h-0.75 after:w-0 after:rounded-full after:bg-[#FF3D1F]
                                     data-active:after:w-13
                                     after:transition-all after:duration-200
                                 "

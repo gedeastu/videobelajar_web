@@ -153,7 +153,7 @@ const Footer = () => {
         </div>
 
         {/* ══ Divider ══ */}
-        <div className="mb-5 h-px w-full bg-[#0000001A]" />
+        <div className="my-5 h-px w-full bg-[#0000001A]" />
 
         {/* ══ Bottom: Social + Copyright ══ */}
         <div className="flex flex-col-reverse items-start gap-6 lg:flex-row lg:items-center lg:justify-between">
